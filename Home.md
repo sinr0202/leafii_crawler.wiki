@@ -93,7 +93,7 @@ Calculates the standard deviation of the number of repititions a words has in th
 
 Returns a list of all the keywords in the database which are less than 0.8414 standard deviations above the mean (bottom 80%)
 
-#[User Functions](https://github.com/sinr0202/leafii_crawler/blob/master/crawler/user_func.py)
+#[User Functions Module](https://github.com/sinr0202/leafii_crawler/blob/master/crawler/user_func.py)
 
 ##Introduction
 
