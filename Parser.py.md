@@ -6,9 +6,7 @@ A module to edit and sort the word_count database with words parsed from the htm
 
 ## Functions in parser:
 
-```
 [get_all_urls()](https://github.com/sinr0202/leafii_crawler/blob/master/crawler/parser.py#L7)
-```
 Returns a list of all the urls users have submitted.
 
 ```
