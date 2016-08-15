@@ -14,26 +14,26 @@ Returns a list of all the urls users have submitted.
 
 Returns user info given the user id.
 
-###[find_user_by_email(email)](https://github.com/sinr0202/leafii_crawler/blob/master/crawler/administer.py#L51)
+###[find_user_by_email(email)](https://github.com/sinr0202/leafii_crawler/blob/master/crawler/administer.py#L54)
 
 Returns user info given the user email.
 
-###[find_user_by_name(name)](https://github.com/sinr0202/leafii_crawler/blob/master/crawler/administer.py#L73)
+###[find_user_by_name(name)](https://github.com/sinr0202/leafii_crawler/blob/master/crawler/administer.py#L79)
 
 Returns a list of users info given a name.
 
-###[parse_user_site(user_id)](https://github.com/sinr0202/leafii_crawler/blob/master/crawler/administer.py#L130)
+###[parse_user_site(user_id)](https://github.com/sinr0202/leafii_crawler/blob/master/crawler/administer.py#L139)
 
 Parses a user's site given a user id.
 
-###[parse_all_users()](https://github.com/sinr0202/leafii_crawler/blob/master/crawler/user_func.py#L250)
+###[parse_all_users()](https://github.com/sinr0202/leafii_crawler/blob/master/crawler/administer.py#L248)
 
 Parse the sites of all users in database.
 
-###[delete_user_keywords(user_id)](https://github.com/sinr0202/leafii_crawler/blob/master/crawler/user_func.py#L267)
+###[delete_user_keywords(user_id)](https://github.com/sinr0202/leafii_crawler/blob/master/crawler/administer.py#L268)
 
 Deletes all the keywords of a user, given an id.
 
-###[delete_all_keywords()](https://github.com/sinr0202/leafii_crawler/blob/master/crawler/user_func.py#L290)
+###[delete_all_keywords()](https://github.com/sinr0202/leafii_crawler/blob/master/crawler/administer.py#L294)
 
 Empties the keyword database for all users.
