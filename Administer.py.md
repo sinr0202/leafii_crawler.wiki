@@ -37,7 +37,3 @@ Deletes all the keywords of a user, given an id.
 ###[delete_all_keywords()](https://github.com/sinr0202/leafii_crawler/blob/master/crawler/user_func.py#L305)
 
 Empties the keyword database for all users.
-
-###[re_parse_all()](https://github.com/sinr0202/leafii_crawler/blob/master/crawler/user_func.py#L326)
-
-Deletes the keywords database and parses all users sites.
